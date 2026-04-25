@@ -1,0 +1,10 @@
+@EndUserText.label: 'MAINT PLANT CLANDER REPORT  SER'
+define service ZMAINT_PLAN_SER {
+  expose ZMAIN_PLAN_MAINT_FINAL;
+  expose ZEQUI_F4;
+  expose ZFunctionalLocation_F4;
+  expose ZMaintenancePlannerGroup_F4;
+  expose ZMaintenancePlanningPlant_F4;
+  expose ZMaintenancePlan_F4;
+  expose ZMAINWORKCENTER;
+}
